@@ -15,11 +15,27 @@ Algorithm:
  
 Program:
 
-//type your code here
+~~~
+struct Node   
+{  
+float data;  
+struct Node *next;  
+}*head;  
+void display()  
+{ 
+    struct Node *current=head;
+    while(current!=NULL)
+    {
+        printf("%.2f\n",current->data);
+        current=current->next;
+    }
+}
+~~~
 
 Output:
 
-//paste your output here
+<img width="424" height="469" alt="725393484-9c4a9d87-e0ad-443e-ac66-a65e2ccae7b0" src="https://github.com/user-attachments/assets/3ac2fdd7-8600-44ba-bdc4-296fd4279614" />
+
 
 
 Result:
@@ -40,93 +56,13 @@ Algorithm:
  
 Program:
 
-//type your code here
-
-Output:
-
-//paste your output here
-
-
-
-Result:
-Thus, the program to pop an element from the given stack using liked list is verified successfully.
-
- 
-EXP NO:28 C PROGRAM TO DISPLAY QUEUE ELEMENTS USING LINKED LIST.
-Aim:
-To write a C program to display queue elements using linked list.
-Algorithm:
-1.	Check if Queue is Empty
-2.	Display Queue Elements
-3.	Print the data of the current node pointed to by front
-4.	Update front to point to the next node.
-5.	End the display function.
- 
-Program:
-
-//type your code here
-
-Output:
-
-//paste your output here
-
-Result:
-Thus, the program to display queue elements using linked list is verified successfully.
-
-
- 
-EXP NO:29 C PROGRAM TO INSERT ELEMENTS IN QUEUE USING LINKED LIST
-
-Aim:
-To write a C program to insert elements in queue using linked list
-
-Algorithm:
-1.	Allocate Memory for New Node
-2.	Set Data and Next Pointer
-3.	Check if Queue is Empty
-4.	Set both front and rear to point to the new node p.
-5.	Set the next pointer of the current rear to point to the new node p.
-6.	End of Enqueue Operation
- 
-Program:
-
-//type your code here
-
-Output:
-
-//paste your output here
-
-Result:
-Thus, the program to insert elements in queue using linked list is verified successfully.
-
-
-
-EXP NO:30 C FUNCTION TO FIND THE PEEK OF QUEUE USING LINKED LIST.
-
-
-Aim:
-
-The aim of this function is to retrieve the "peek" (the front element) of a queue implemented using a linked list
-
-Algorithm:
-
-1.	Check if the queue is empty:
-o	If the queue is empty (i.e., the front pointer is NULL), return an error or a message indicating that the queue is empty.
-2.	Access the front element:
-o	If the queue is not empty, return the data stored in the front node of the linked list (i.e., the element at the head of the queue).
-
-Program:
-
-//type your code here
-
-Output:
-
-//paste your output here
-
-
-
-Result:
-
-Thus, the program to retrieve the "peek" (the front element) of a queue implemented using a linked list is verified successfully.
-
-
+~~~
+struct Node   
+{  
+float data;  
+struct Node *next;  
+}*head;  
+void pop()  
+{ 
+    if(head!=0)
+    {
